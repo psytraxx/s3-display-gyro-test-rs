@@ -166,8 +166,8 @@ graph LR
 ## Dependencies
 
 ```toml
-esp-hal = "1.1.1"
-esp-rtos = "0.3.0"
+esp-hal = "1.3.0"
+esp-rtos = "0.5.0"
 embassy-executor = "0.10.0"
 embassy-time = "0.5.1"
 embassy-sync = "0.8.0"
@@ -187,7 +187,7 @@ anyhow = "1.0.102"
 ```bash
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 cargo install espup
-espup install
+espup install --name esp-1.100 --toolchain-version 1.100.0.0
 ```
 
 2. Source the ESP environment:
